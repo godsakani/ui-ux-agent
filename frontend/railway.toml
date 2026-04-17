@@ -1,0 +1,10 @@
+# Deploy from repo root: set Railway service Root Directory to `frontend`
+# Build-time: set VITE_API_URL to your backend public origin (no path), e.g. https://your-api.up.railway.app
+[build]
+builder = "nixpacks"
+buildCommand = "npm run build"
+
+[deploy]
+startCommand = "npm start"
+healthcheckPath = "/"
+healthcheckTimeout = 30

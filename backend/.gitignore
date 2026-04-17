@@ -1,0 +1,4 @@
+.env
+# exclude python cache files
+__pycache__/.
+.DS_Store

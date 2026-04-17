@@ -1,0 +1,5 @@
+# Railway/Nixpacks defaults to Node 18; this app requires Node 20+ (Tailwind 4, React Router 7, etc.).
+# https://nixpacks.com/docs/providers/node
+
+[variables]
+NIXPACKS_NODE_VERSION = "20"

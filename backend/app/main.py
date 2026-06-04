@@ -21,7 +21,7 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-# CORS — set CORS_ORIGINS in Railway (comma-separated) to include your frontend URL
+# CORS — set CORS_ORIGINS on Render (comma-separated) to include your frontend URL
 _settings = get_settings()
 _cors_origins = [
     o.strip() for o in _settings.cors_origins.split(",") if o.strip()

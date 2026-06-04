@@ -1,0 +1,23 @@
+# Render Web Service — set Root Directory to `backend` if not using the repo-root render.yaml Blueprint.
+# https://render.com/docs/web-services
+
+services:
+  - type: web
+    name: ui-ux-agent-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.8
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGO_URL
+        sync: false
+      - key: MONGO_DB_NAME
+        value: uiux_agent
+      - key: CORS_ORIGINS
+        sync: false

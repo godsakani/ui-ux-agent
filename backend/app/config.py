@@ -25,7 +25,7 @@ class Settings(BaseSettings):
     backend_host: str = "0.0.0.0"
     backend_port: int = 8000
 
-    # Comma-separated origins for CORS (append your Railway frontend URL in production)
+    # Comma-separated origins for CORS (include your Render/Railway frontend URL in production)
     cors_origins: str = "http://localhost:5173,http://localhost:3000"
 
     model_config = {

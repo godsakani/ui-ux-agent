@@ -1,8 +1,8 @@
 import axios from "axios";
+import { API_BASE_URL } from "./baseUrl.js";
 
 const client = axios.create({
-  // Production: set VITE_API_URL to your backend public URL (e.g. https://api.up.railway.app), no trailing slash
-  baseURL: import.meta.env.VITE_API_URL ? `${import.meta.env.VITE_API_URL}/api` : "/api",
+  baseURL: API_BASE_URL,
   headers: {
     "Content-Type": "application/json",
   },

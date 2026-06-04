@@ -1,5 +1,6 @@
 import { useState, useCallback, useRef } from "react";
 import { useChatStore } from "@/stores/chatStore";
+import { API_BASE_URL } from "@/api/baseUrl.js";
 
 /**
  * Custom hook for SSE-based chat streaming.
@@ -44,7 +45,7 @@ export function useChat() {
       abortRef.current = controller;
 
       try {
-        const res = await fetch("/api/chat", {
+        const res = await fetch(`${API_BASE_URL}/chat`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",

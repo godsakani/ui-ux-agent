@@ -1,5 +1,6 @@
 # Deploy from repo root: set Railway service Root Directory to `frontend`
-# Build-time: set VITE_API_URL to your backend public origin (no path), e.g. https://your-api.up.railway.app
+# Build-time: set VITE_API_URL to your backend public origin (no path), e.g. https://ui-ux-agent-api.onrender.com
+# Or rely on frontend/.env.production for Render builds.
 [build]
 builder = "nixpacks"
 buildCommand = "npm run build"
